@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: 39 48% 94%;
+  --foreground: 24 13% 8%;
+  --card: 38 100% 98%;
+  --card-foreground: 24 13% 8%;
+  --primary: 24 42% 25%;
+  --primary-foreground: 38 100% 98%;
+  --secondary: 151 13% 42%;
+  --secondary-foreground: 38 100% 98%;
+  --muted: 43 34% 88%;
+  --muted-foreground: 25 10% 38%;
+  --accent: 168 26% 85%;
+  --accent-foreground: 24 13% 8%;
+  --destructive: 0 72% 42%;
+  --destructive-foreground: 38 100% 98%;
+  --border: 28 22% 82%;
+  --input: 28 22% 82%;
+  --ring: 151 13% 42%;
+  --radius: 0.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(94, 118, 105, 0.16), transparent 34rem),
+    linear-gradient(180deg, #f8f1e5 0%, #f4eadb 45%, #efe4d3 100%);
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(165, 95, 63, 0.28);
+}
+
+.surface-grid {
+  background-image:
+    linear-gradient(rgba(23, 20, 18, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 20, 18, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
