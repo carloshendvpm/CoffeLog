@@ -1,8 +1,8 @@
 # CoffeeLog Backend
 
-API Ruby on Rails do CoffeeLog. A documentacao principal do projeto esta no [`../README.md`](../README.md).
+Ruby on Rails API for CoffeeLog. The main project documentation is in [`../README.md`](../README.md).
 
-## Comandos Rapidos
+## Quick Commands
 
 ```bash
 bundle install
@@ -11,7 +11,7 @@ bin/rails db:seed
 bin/rails server -p 3001
 ```
 
-Para rodar os testes:
+Run the tests:
 
 ```bash
 bin/rails test
